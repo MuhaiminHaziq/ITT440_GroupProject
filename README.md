@@ -5,7 +5,9 @@ A multi-language concurrent TCP client-server application built for **ITT440 (Ne
 ## Teammate Setup Guide (Ubuntu)
 
 Follow these steps on your Ubuntu machine to clone the repository, set up Git, and push your changes.
-PLEASEEEEEEEEEEEEEEEEEEEEEEEEE PUSH COMPILE FILE DALAM REPO/LETAK COMPLIE FILE DALAM .gitignore. 
+PLEASEEEEEEEEEEEEEEEEEEEEEEEEE PUSH COMPILE FILE DALAM .gitignore/LETAK COMPLIE FILE DALAM .gitignore. 
+
+REASON: TAK NAK PULL COMPILE FILE MASING II YANG BERLAINAN
 
 KORANG RUN:
 
