@@ -6,12 +6,13 @@ A multi-language concurrent TCP client-server application built for **ITT440 (Ne
 
 Follow these steps on your Ubuntu machine to clone the repository, set up Git, and push your changes.
 PLEASEEEEEEEEEEEEEEEEEEEEEEEEE JANGAN PUSH COMPILE FILE DALAM REPO. KORANG RUN:
----------REGARDS HAZIQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ SEMMMMMMMMMMMMBOIIIIIIIIIIIIIIIIIIIII---------
 
 ```bash
 printf "client\nserver\n" > .gitignore
 ```
 PASTU TANYA GEMINI TIME BILA NAK RUNNNNNNNNNNNNNNNNNNNNNN
+
+---------REGARDS HAZIQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQ SEMMMMMMMMMMMMBOIIIIIIIIIIIIIIIIIIIII---------
 
 ### 1. Prerequisites
 Make sure `git`, `gcc` are installed on Ubuntu:
