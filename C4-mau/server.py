@@ -18,7 +18,7 @@ def handle_client(conn: socket.socket, addr: tuple[str, int]) -> None:
 
             recv_buffer += data
 
-            # Process every complete newline-delimited message
+            
             while b"\n" in recv_buffer:
                 line, recv_buffer = recv_buffer.split(b"\n", 1)
                 message = line.decode("utf-8", errors="replace").rstrip("\r")
@@ -56,7 +56,7 @@ def main() -> None:
     try:
         server_sock.bind(("0.0.0.0", port))
         server_sock.listen(5)
-        server_sock.settimeout(1.0)  # Keeps Ctrl+C responsive across OSes
+        server_sock.settimeout(1.0)  
         print(f"[*] Python Server listening on port {port}...")
 
         while True:
@@ -65,7 +65,7 @@ def main() -> None:
             except socket.timeout:
                 continue
 
-            conn.settimeout(None)  # Ensure client recv() stays blocking
+            conn.settimeout(None)  
             worker = threading.Thread(
                 target=handle_client,
                 args=(conn, addr),

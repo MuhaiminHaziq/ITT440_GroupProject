@@ -47,7 +47,7 @@ async function main() {
         return;
       }
 
-      // Skip blank lines so clients don't hang against servers that ignore them
+      
       if (message.length === 0) {
         continue;
       }
